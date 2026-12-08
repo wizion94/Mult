@@ -1,10 +1,10 @@
 import os, sys
 here = os.path.dirname(os.path.abspath(__file__))
-out = sys.argv[1]  # папка для готовых html
+out = sys.argv[1]
 titles = {
  '01-pixel-art': 'Pixel Art — пиксель-арт', '02-flat-vector': 'Flat Vector — плоский вектор', '03-neon-lines': 'Neon Lines — неоновые линии',
  '04-crayon': 'Crayon Drawing — рисунок мелками', '05-paper-cutout': 'Paper Cut-out — аппликация', '06-rubber-hose': 'Rubber Hose — мультик 30-х',
- '07-blueprint': 'Blueprint — синий чертёж', '08-low-poly': 'Low Poly — лоу-поли', '09-ascii': 'ASCII — картинка из символов', '10-claymation': 'Claymation — пластилин'}
+ '07-blueprint': 'Blueprint — синий чертёж', '08-low-poly': 'Low Poly — лоу-поли', '09-ascii': 'ASCII — картинка из символов', '10-claymation': 'Claymation — пластилин', '11-flat-runner': 'Flat Vector — бегущий человек'}
 rd = lambda p: open(os.path.join(here, p), encoding='utf-8').read()
 core, raster = rd('core.js'), rd('raster.js')
 os.makedirs(out, exist_ok=True)
